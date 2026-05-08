@@ -1,0 +1,39 @@
+{
+  "component": "bm25_retriever",
+  "timestamp": "2026-05-08T16:49:47.628343",
+  "total_tests": 5,
+  "passed_tests": 5,
+  "failed_tests": 0,
+  "test_details": [
+    {
+      "test_name": "test_build_index_implementation",
+      "passed": true,
+      "error_message": null,
+      "timestamp": "2026-05-08T16:49:47.603905"
+    },
+    {
+      "test_name": "test_initialization",
+      "passed": true,
+      "error_message": null,
+      "timestamp": "2026-05-08T16:49:47.604552"
+    },
+    {
+      "test_name": "test_k_parameter_functionality",
+      "passed": true,
+      "error_message": null,
+      "timestamp": "2026-05-08T16:49:47.623308"
+    },
+    {
+      "test_name": "test_multiple_queries",
+      "passed": true,
+      "error_message": null,
+      "timestamp": "2026-05-08T16:49:47.626267"
+    },
+    {
+      "test_name": "test_retrieve_implementation",
+      "passed": true,
+      "error_message": null,
+      "timestamp": "2026-05-08T16:49:47.627942"
+    }
+  ]
+}
